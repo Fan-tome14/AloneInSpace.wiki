@@ -11,6 +11,6 @@
 
 **Liens Externes**
 
-* [Dépôt GitHub du Projet](https://github.com/clementoune/AloneInSpace)
+* [Dépôt GitHub du Projet](https://github.com/Fan-tome14/AIS)
 
 ---
