@@ -8,8 +8,6 @@ Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR 
   <ul>
     <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#in%C3%A8s">Inès</a></li>
     <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#alexis">Alexis</a></li>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#clementine">Clémentine</a></li>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#ilyes">Ilyes</a></li>
   </ul>
 </details>
 
@@ -18,14 +16,12 @@ Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR 
   <ul>
     <li><a href="https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet#in%C3%A8s">Inès</a></li>
     <li><a href="https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet#alexis">Alexis</a></li>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet#clementine">Clémentine</a></li>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet#ilyes">Ilyes</a></li>
   </ul>
 </details>
 
 <details>
   <summary><strong>Autocritiques</strong></summary>
   <ul>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/autocritiques">Lien vers le bilan d'autocritiques</a></li>
+    <li><a href="https://github.com/Fan-tome14/AIS/wiki/autocritiques">Lien vers le bilan d'autocritiques</a></li>
   </ul>
 </details>
