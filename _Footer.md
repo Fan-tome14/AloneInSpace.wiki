@@ -3,5 +3,5 @@
   <br>
   Équipe : Alexis, Inès
   <br>
-  <a href="https://github.com/clementoune/AloneInSpace">Lien vers le dépôt GitHub</a>
+  <a href="https://github.com/Fan-tome14/AIS">Lien vers le dépôt GitHub</a>
 </p>
