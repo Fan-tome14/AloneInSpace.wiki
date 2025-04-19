@@ -6,16 +6,16 @@ Bienvenue sur le wiki du projet AloneInSpace ! Ce projet est une aventure en VR 
 <details>
   <summary><strong>L'équipe</strong></summary>
   <ul>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#in%C3%A8s">Inès</a></li>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/L'equipe-AloneInSpace#alexis">Alexis</a></li>
+    <li><a href="https://github.com/Fan-tome14/AIS/wiki/L'equipe-AloneInSpace#in%C3%A8s">Inès</a></li>
+    <li><a href="https://github.com/Fan-tome14/AIS/wiki/L'equipe-AloneInSpace#alexis">Alexis</a></li>
   </ul>
 </details>
 
 <details>
   <summary><strong>Contributions</strong></summary>
   <ul>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet#in%C3%A8s">Inès</a></li>
-    <li><a href="https://github.com/clementoune/AloneInSpace/wiki/Contributions-au-projet#alexis">Alexis</a></li>
+    <li><a href="https://github.com/Fan-tome14/AIS/wiki/Contributions-au-projet#in%C3%A8s">Inès</a></li>
+    <li><a href="https://github.com/Fan-tome14/AIS/wiki/Contributions-au-projet#alexis">Alexis</a></li>
   </ul>
 </details>
 
