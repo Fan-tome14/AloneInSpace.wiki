@@ -62,17 +62,30 @@
 
   * **💡 Contributions au Projet :**
 
+    * J'ai réaliser le **trailer**, je me suis occupé de **prendre chaque prise de vue** et le **montage**.
     * J'ai mis en place le système qui dit aux joueurs quelles **missions** ils doivent réaliser à chaque étape du jeu. Ce script est relié à tous les éléments qui sont importants pour chaque mission. Par exemple, une mission demande de trouver un fusible et de le replacer, le script va vérifier si le joueur a bien replacé le fusible dans le boîtier. Et ceci pour chaque mission, j'ai donc interagi avec les éléments de missions qu'Inès avait mis en place pour pouvoir récupérer leurs états.
-    * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu.
+    * Je me suis occupé de ranger tous les **dossiers** et les **fichiers** du projet pour que tout soit bien organisé, et j'ai aussi organisé les objets directement dans les différentes scènes du jeu. J'ai nettoyer le fichier Builds des models que nous n'utilisions plus.
     * J'ai travaillé pour que le jeu ne fasse pas d'**erreurs** et pour que le joueur ne puisse pas faire des choses qui ne sont pas permises au mauvais moment (par exemple, cliquer sur le casque au premier jour avant d'avoir activé ses missions).
+    * **Optimisation** des scripts, commentaires du code, **refonte** script changedScene, **repositionnement** des différents **gameObject** des scènes.
 
     * J'ai créé des **missions** pour les jours 1 et 2 du jeu.
         * Modifications des boutons d'interactions suite au retour d'utilisateurs qui indiquaient un manque de cohérence.
 
+        * **Décollage :**
+            * Modification de la fusée et de ses éléments (j'ai garder le script d'Inès).
+            * **Création** du système de **caméra de surveillance** dans la salle.
+            * Ajout de la salle dans laquelle ce trouve le joueur.
+
         * **Jour 1 :**
             * Modification du script d'état du casque pour pouvoir le retirer de sa tête via le "grab" plutôt que par un bouton.
+            * Repositionnement des items.
 
         * **Jour 2 :**
             * Création du script pour la mission où l'utilisateur doit placer les fusibles dans la boîte quand l'utilisateur l'amène dedans. Ce script gère les effets spéciaux et les désactive quand l'utilisateur a placé tous les fusibles.
             * Création du script pour la mission où l'utilisateur doit "grab" le scotch et boucher les fuites de gaz. Ce script vérifie que l'utilisateur "grab" bien le scotch et pas un autre élément, et si c'est bien le scotch, cela rebouche la fuite et diminue la fumée présente.
+
+        * **Jour 3 :**
+            * Gestionnaire des missions pour chacune des missions.
+            * Débug du script du marteau quand il interagit avec les cloues.
+
 </details>
