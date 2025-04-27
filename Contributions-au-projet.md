@@ -69,8 +69,6 @@
     * **Optimisation** des scripts, commentaires du code, **refonte** script changedScene, **repositionnement** des différents **gameObject** des scènes.
 
     * J'ai créé des **missions** pour les jours 1 et 2 du jeu.
-        * Modifications des boutons d'interactions suite au retour d'utilisateurs qui indiquaient un manque de cohérence.
-
         * **Décollage :**
             * Modification de la fusée et de ses éléments (j'ai garder le script d'Inès).
             * **Création** du système de **caméra de surveillance** dans la salle.
